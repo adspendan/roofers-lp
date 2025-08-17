@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roofers HQ+ — Sales Spec One‑Pager</title>
+  <style>
+    :root{
+      --bg:#0e1116; --card:#141923; --muted:#8aa4bf; --accent:#5dd6ff; --accent2:#9cff6a; --ring:#2a3141; --text:#e9eef6; --warn:#ffd166;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    a{color:var(--accent);text-decoration:none}
+    .wrap{max-width:1120px;margin:0 auto;padding:28px}
+    .hero{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:linear-gradient(90deg,rgba(93,214,255,.15),rgba(156,255,106,.15));border:1px solid var(--ring);font-weight:600;color:var(--muted);text-transform:uppercase;font-size:12px;letter-spacing:.1em}
+    .h1{font-size:40px;line-height:1.1;margin:14px 0 8px}
+    .sub{color:var(--muted)}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{padding:12px 18px;border-radius:14px;border:1px solid var(--ring);background:#0f1622;cursor:pointer;font-weight:700}
+    .btn.primary{background:linear-gradient(135deg,#1f7cff,#61e7ff);color:#04121e;border:none}
+    .btn.ghost{background:transparent}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid var(--ring);border-radius:18px;padding:18px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .tag{display:inline-flex;gap:6px;align-items:center;padding:6px 10px;border-radius:999px;border:1px solid var(--ring);color:var(--muted);font-size:12px}
+    .price{font-weight:800;font-size:20px;color:var(--accent2)}
+    .muted{color:var(--muted)}
+    .list{margin:10px 0 0;padding-left:18px}
+    .list li{margin:6px 0}
+    .stripe{border:1px dashed var(--ring);padding:14px;border-radius:14px;background:rgba(255,209,102,.07)}
+    .icons{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+    .icon{display:flex;gap:10px;align-items:flex-start;padding:12px;border-radius:14px;border:1px solid var(--ring);background:rgba(255,255,255,.03)}
+    .icon svg{width:22px;height:22px;flex:0 0 22px}
+    .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    footer{opacity:.8;margin:28px 0}
+    @media (max-width:980px){.hero{grid-template-columns:1fr}.grid-3,.grid-4,.icons,.why{grid-template-columns:1fr}}
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff;color:#111}
+      .card, .stripe, .icon{border-color:#ddd;background:#fff}
+      a{color:#0b5bd3}
+      .btn{display:none}
+      .wrap{padding:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero card">
+      <div>
+        <span class="badge">Roofers HQ+ • Operator‑ready</span>
+        <h1 class="h1">Run your roofing business from one HQ</h1>
+        <p class="sub">Quotes, crews, cashflow, customer comms & marketing — unified in an AI‑powered control panel. Launch in weeks, not months.</p>
+        <div class="cta">
+          <a class="btn primary" href="#tiers">Start Foundation ($10K)</a>
+          <a class="btn ghost" href="#contact">Scope Operator (from $35K)</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="stripe">
+          <strong>Quick ROI Snapshot</strong>
+          <ul class="list">
+            <li>Capture 24/7 with AI receptionist → fewer missed jobs</li>
+            <li>Photo→Estimate in minutes → faster close</li>
+            <li>Crew & supplier sync → less idle time, higher margin</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tiers" style="margin-top:22px" class="grid-3">
+      <div class="card">
+        <div class="tag">Foundation</div>
+        <div class="price">$10K+</div>
+        <ul class="list">
+          <li>Mac Studio + Operator OS install (local/private)</li>
+          <li>HQ Core: Estimator Lite, Scheduling, Job Tracker, Comms</li>
+          <li>Revenue & Cash Dashboard + QuickBooks sync</li>
+          <li>Proposal → e‑Sign → Invoice flow</li>
+          <li>Marketplace access to add HQ modules (priced per module)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="tag">Operator (White‑Glove)</div>
+        <div class="price">$35K–$100K+</div>
+        <ul class="list">
+          <li>Custom build: drones, insurance, compliance, fleet, AR</li>
+          <li>CrewAI roles + private LLMs tuned to your workflows</li>
+          <li>Deep integrations (suppliers, finance, ERP)</li>
+          <li>Change management, training, and migration</li>
+          <li>SOW‑based roadmap with milestones & SLAs</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="modules" style="margin-top:22px" class="card">
+      <h3 style="margin:0 0 12px">Key Modules (buy more in Marketplace)</h3>
+      <div class="icons">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 12l9-9 9 9"/><path d="M9 21V9h6v12"/></svg>
+          <div><strong>AI Estimator</strong><div class="muted">Photo→line‑item quote in minutes</div></div>
+        </div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M3 10h18M8 2v4"/></svg>
+          <div><strong>Crew Scheduling</strong><div class="muted">Drag‑drop calendar, clash alerts</div></div>
+        </div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16v12H4z"/><path d="M8 20h8"/></svg>
+          <div><strong>Job Progress</strong><div class="muted">Photo timeline & % complete</div></div>
+        </div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          <div><strong>Revenue & Cash</strong><div class="muted">Booked, collected, AR</div></div>
+        </div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 16.92V19a2 2 0 0 1-2 2h-3.5a4.5 4.5 0 1 0 0-9H20a2 2 0 0 1 2 2v2.92z"/><path d="M6.5 12.5a4.5 4.5 0 1 0 0 9H10"/></svg>
+          <div><strong>AI Receptionist</strong><div class="muted">24/7 calls & SMS booking</div></div>
+        </div>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <div><strong>Operator Dash</strong><div class="muted">Empire‑level control center</div></div>
+        </div>
+      </div>
+      <div style="margin-top:14px" class="stripe">
+        <strong>Marketplace Add‑Ons</strong>
+        <div class="muted">Pick and stack HQ modules as you grow — typical modules $3K–$10K each (prices vary with promos). Examples: Drone Inspection, Insurance Claims AI, Safety & OSHA, AR Visualizer, Fleet, Advanced Analytics.</div>
+      </div>
+    </section>
+
+    <section style="margin-top:22px" class="why">
+      <div class="card"><strong>One HQ, No Chaos</strong><div class="muted">Replace 5–7 disconnected tools with a single control panel.</div></div>
+      <div class="card"><strong>AI‑Native</strong><div class="muted">From estimating to foreman oversight — automation that saves hours.</div></div>
+      <div class="card"><strong>Scales With You</strong><div class="muted">Start at Foundation, graduate to Operator as you grow.</div></div>
+    </section>
+
+    <section style="margin-top:22px" class="card">
+      <h3 style="margin:0 0 10px">Objection Crushers</h3>
+      <div class="grid-4">
+        <div class="stripe"><strong>“We have too many apps.”</strong><br/><span class="muted">HQ+ unifies CRM, estimating, crews, and cash.</span></div>
+        <div class="stripe"><strong>“Too expensive.”</strong><br/><span class="muted">One saved job or crew‑day covers the fee.</span></div>
+        <div class="stripe"><strong>“Not ready for AI.”</strong><br/><span class="muted">Foundation first. Add AI as you go.</span></div>
+        <div class="stripe"><strong>“We’ll wait.”</strong><br/><span class="muted">Missed season = missed revenue forever.</span></div>
+      </div>
+    </section>
+
+    <section style="margin-top:22px" class="card">
+      <h3 style="margin:0 0 10px">Cross‑Sell: Marketing HQ</h3>
+      <p class="muted">Pair OperatorHQ with AdSpend Agency to run storm‑triggered local ads and convert them inside the same HQ.</p>
+    </section>
+
+    <!-- Proof & Guarantees -->
+    <section id="proof" style="margin-top:22px" class="card">
+      <h3 style="margin:0 0 10px">Proof, Security & Integrations</h3>
+      <div class="stripe" style="margin-bottom:12px">
+        <strong>Outcome Metrics</strong>
+        <ul class="list">
+          <li>Time‑to‑Live: <strong>2–3 weeks</strong> (Foundation install + onboarding)</li>
+          <li>Estimating time ↓ <strong>≈80%</strong> (photo→estimate)</li>
+          <li>Missed‑call loss ↓ <strong>≈100%</strong> (AI receptionist captures after‑hours)</li>
+        </ul>
+      </div>
+      <div class="grid-3" style="margin-bottom:12px">
+        <div class="card">
+          <strong>Security</strong>
+          <div class="muted">Local <em>Mac Studio + Operator OS</em>. Private LLM option. Your data stays on your hardware.</div>
+        </div>
+        <div class="card">
+          <strong>Integrations</strong>
+          <div class="muted">QuickBooks • Twilio • Google Workspace • Stripe/ACH • <em>Operator‑tier:</em> EagleView/Hover* • ABC/Beacon*</div>
+        </div>
+        <div class="card">
+          <strong>Onboarding & SLA</strong>
+          <div class="muted">Foundation ≤ <strong>14 business days</strong>. Operator = milestone‑based SOW with SLAs & training.</div>
+        </div>
+      </div>
+      <div class="stripe">
+        <strong>What customers say</strong>
+        <div class="muted">“Closed 11 roofs first month. HQ+ paid for itself in two weeks.” — Regional Contractor</div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px" class="card">
+      <div class="cta">
+        <a class="btn primary" href="#tiers">Start Foundation ($10K)</a>
+        <a class="btn ghost" href="#tiers">Scope Operator (from $35K)</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="muted">© OperatorHQ • AdSpend Agency — Streetwear • Ecom • Trades (Roofing, HVAC, Solar)</div>
+    </footer>
+  </div>
+</body>
+</html>
